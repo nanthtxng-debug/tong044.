@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>อาหารและของฝาก | เที่ยวบ้านเรา</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .food-img {
+      width: 100%;
+      max-height: 260px;
+      object-fit: cover;
+      border-radius: 0.5rem;
+      margin: 0.75rem 0;
+      border: 1px solid #d1e2d7;
+    }
+    .search-box {
+      background: #f4f9f6;
+      padding: 1.25rem;
+      border-radius: 0.75rem;
+      border: 1px solid #d1e2d7;
+      margin: 1.5rem 0;
+    }
+    .search-input {
+      width: 100%;
+      padding: 0.75rem 1rem;
+      font-size: 1rem;
+      border: 1px solid #b5cfc0;
+      border-radius: 0.5rem;
+      box-sizing: border-box;
+      margin-top: 0.5rem;
+    }
+    .search-input:focus {
+      outline: none;
+      border-color: #2e7d32;
+    }
+    .badge {
+      display: inline-block;
+      background-color: #e2f1e8;
+      color: #1e5631;
+      padding: 0.25rem 0.65rem;
+      border-radius: 1rem;
+      font-size: 0.85rem;
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+    }
+    .shop-block {
+      margin-top: 1.25rem;
+      padding-top: 1rem;
+      border-top: 1px dashed #d1e2d7;
+    }
+    .shop-block:first-of-type {
+      border-top: none;
+      padding-top: 0;
+    }
+    #noResult {
+      display: none;
+      text-align: center;
+      padding: 1.5rem;
+      color: #666;
+      background: #f9f9f9;
+      border-radius: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="site-name">เที่ยวบ้านเรา</p>
+    <nav aria-label="เมนูหลัก">
+      <ul>
+        <li><a href="index.html">หน้าแรก</a></li>
+        <li><a href="places.html">ที่เที่ยว</a></li>
+        <li><a href="food.html" aria-current="page">อาหาร</a></li>
+        <li><a href="plan.html">วางแผนเที่ยว</a></li>
+        <li><a href="travel.html">ข้อมูลการเดินทาง</a></li>
+        <li><a href="login.html">เข้าสู่ระบบ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>อาหารและของฝาก</h1>
+    <p>ชิมเมนูอร่อยประจำถิ่นและเลือกซื้อของฝากจากชุมชน</p>
+
+    <section class="card">
+      <h2>อาหารพื้นถิ่น</h2>
+      <img class="food-img" src="images/อาหารพื้นถิ่น.jpg" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='images/pic2.png';}" alt="อาหารพื้นถิ่น">
+      <p>แนะนำเมนูเด่นของชุมชน พร้อมบอกว่าหาซื้อได้ที่ไหน ปรุงสดใหม่ด้วยวัตถุดิบท้องถิ่นและสูตรดั้งเดิมของคนในพื้นที่</p>
+      <ul>
+        <li>สำรับอาหารพื้นบ้านประจำถิ่น — หาซื้อได้ที่ตลาดชุมชนและร้านอาหารท้องถิ่น</li>
+        <li>ขนมหวานและเครื่องดื่มสมุนไพร — เหมาะสำหรับเติมพลังระหว่างเดินเที่ยว</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>เมนูแนะนำและจุดแวะชิม</h2>
+      <img class="food-img" src="images/เมนูแนะนำและจุดแวะชิม.jpg" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='images/pic1.png';}" alt="เมนูแนะนำและจุดแวะชิม">
+      <p>รวมจานเด็ดและของว่างยอดนิยมที่นักท่องเที่ยวนิยมแวะชิมเมื่อมาเยือนชุมชน</p>
+    </section>
+
+    <section class="card">
+      <h2>ของฝากจากชุมชน</h2>
+      <img class="food-img" src="images/ของฝากจากชุมชน.jpg" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='images/market1.png';}" alt="ของฝากจากชุมชน">
+      <p>แนะนำผลิตภัณฑ์ท้องถิ่นและจุดจำหน่ายที่ผู้เดินทางแวะได้ ช่วยสนับสนุนรายได้ให้แก่กลุ่มอาชีพในชุมชน</p>
+      <ul>
+        <li>ผลไม้ตามฤดูกาลและสินค้าแปรรูป — จำหน่ายที่จุดจำหน่ายของฝากชุมชน</li>
+        <li>งานหัตถกรรมและเครื่องจักสาน — ผลิตโดยกลุ่มแม่บ้านและช่างฝีมือในท้องถิ่น</li>
+      </ul>
+    </section>
+
+    <hr style="border: 0; border-top: 1px solid #d1e2d7; margin: 2rem 0;">
+
+    <h2>ค้นหาร้านอาหารแนะนำทั้ง 8 อำเภอ จังหวัดประจวบคีรีขันธ์</h2>
+    <div class="search-box">
+      <label for="searchInput"><strong>พิมพ์ชื่ออำเภอ ชื่อร้านอาหาร หรือเมนู:</strong></label>
+      <input type="text" id="searchInput" class="search-input" placeholder="ลองพิมพ์: หัวหิน, ปราณบุรี, สามร้อยยอด, กุยบุรี, เมือง, ทับสะแก, บางสะพาน..." onkeyup="searchDistrict()">
+    </div>
+
+    <div id="noResult">
+      <p>ไม่พบร้านอาหารในอำเภอที่ค้นหา ลองพิมพ์ชื่ออำเภอในจังหวัดประจวบคีรีขันธ์ เช่น <strong>"หัวหิน"</strong> หรือ <strong>"บางสะพาน"</strong></p>
+    </div>
+
+    <!-- 1. อำเภอหัวหิน -->
+    <section class="card district-item">
+      <span class="badge">📍 อำเภอหัวหิน</span>
+      <h3>3 ร้านอาหารแนะนำ อำเภอหัวหิน</h3>
+
+      <div class="shop-block">
+        <h4>1. ร้านสังเวียนซีฟู้ด</h4>
+        <img class="food-img" src="images/ร้านสังเวียนซีฟู้ด.jpg" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='images/pic1.png';}" alt="ร้านสังเวียนซีฟู้ด อำเภอหัวหิน">
+        <p>ร้านอาหารทะเลบรรยากาศดีริมชายหาด เมนูเด็ด ปูม้านึ่ง หอยเชลล์อบเนยกระเทียม ปลากะพงทอดน้ำปลา</p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/place/%E0%B9%82%E0%B8%81%E0%B8%97%E0%B8%B4+%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%B2%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B8%AB%E0%B8%B4%E0%B8%99/@12.5714884,99.9541925,17z/data=!3m1!4b1!4m6!3m5!1s0x30fdac6d077aa2c3:0x9ff035020a80abfa!8m2!3d12.5714884!4d99.9567674!16s%2Fg%2F1hc1npnhz?entry=ttu">เปิดแผนที่ Google Maps</a>
+  <div class="map-box">
+    <iframe src="https://maps.google.com/maps?q=12.5714884,99.9567674&hl=th&z=17&output=embed" loading="lazy"></iframe>
+  </div>
+
+      <div class="shop-block">
+        <h4>2. ร้านโกทิ หัวหิน</h4>
+        <img class="food-img" src="images/ร้านโกทิ หัวหิน.jpg" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='images/pic2.png';}" alt="ร้านโกทิ หัวหิน">
+        <p>ร้านอาหารไทย-จีนเก่าแก่ตรงข้ามตลาดโต้รุ่ง เมนูเด็ด ต้มยำกุ้งน้ำข้น หอยจ๊อปู ไข่เจียวหอยนางรม</p>
+         <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/place/%E0%B9%82%E0%B8%81%E0%B8%97%E0%B8%B4+%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%B2%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B8%AB%E0%B8%B4%E0%B8%99/@12.5714884,99.9541925,17z/data=!3m1!4b1!4m6!3m5!1s0x30fdac6d077aa2c3:0x9ff035020a80abfa!8m2!3d12.5714884!4d99.9567674!16s%2Fg%2F1hc1npnhz?entry=ttu">เปิดแผนที่ Google Maps</a>
+  <div class="map-box">
+    <iframe src="https://maps.google.com/maps?q=12.5714884,99.9567674&hl=th&z=17&output=embed" loading="lazy"></iframe>
+  </div>
+
+      <div class="shop-block">
+        <h4>3. ข้าวเหนียวมะม่วงป้าเจือ</h4>
+        <img class="food-img" src="images/ข้าวเหนียวมะม่วงป้าเจือ.jpg" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='images/market1.png';}" alt="ข้าวเหนียวมะม่วงป้าเจือ หัวหิน">
+        <p>ร้านขนมหวานระดับตำนานซอยหัวหิน 57 ข้าวเหนียวมูนนุ่มหอมกะทิทานคู่กับมะม่วงสุกหวานฉ่ำ</p>
+        <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/place/%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B5%E0%B8%A2%E0%B8%A7%E0%B8%A1%E0%B8%B0%E0%B8%A1%E0%B9%88%E0%B8%A7%E0%B8%87%E0%B8%9B%E0%B9%89%E0%B8%B2%E0%B9%80%E0%B8%88%E0%B8%B7%E0%B8%AD/@12.5712195,99.9575317,17z/data=!3m1!4b1!4m6!3m5!1s0x30fdabb2f97c689b:0xa8cecc817f76c20a!8m2!3d12.5712195!4d99.9601066!16s%2Fg%2F1hm3p1g67?entry=ttu">เปิดแผนที่ Google Maps</a>
+  <div class="map-box">
+    <iframe src="https://maps.google.com/maps?q=12.5712195,99.9601066&hl=th&z=17&output=embed" loading="lazy"></iframe>
+  </div>
+    </section>
+
+    <!-- 2. อำเภอปราณบุรี -->
+    <section class="card district-item">
+      <span class="badge">📍 อำเภอปราณบุรี</span>
+      <h3>3 ร้านอาหารแนะนำ อำเภอปราณบุรี</h3>
+
+      <div class="shop-block">
+        <h4>1. ร้านอุดมโภชนา ปากน้ำปราณ</h4>
+        <img class="food-img" src="images/ร้านอุดมโภชนา ปากน้ำปราณ.jpg" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='images/pic1.png';}" alt="ร้านอุดมโภชนา ปากน้ำปราณ">
+        <p>ร้านอาหารทะเลเก่าแก่ริมทะเลปากน้ำปราณ เมนูเด็ด หมึกแดดเดียวทอด ปลาทูซาเตี๊ยะ</p>
+        <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/place/%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%B8%E0%B8%94%E0%B8%A1%E0%B9%82%E0%B8%A0%E0%B8%8A%E0%B8%99%E0%B8%B2/@12.3683088,99.996936,17z/data=!3m1!4b1!4m6!3m5!1s0x30fdb18882ebb4a5:0x821bfb01b3b9191!8m2!3d12.3683088!4d99.9995109!16s%2Fg%2F1wt3kvrx?entry=ttu">เปิดแผนที่ Google Maps</a>
+  <div class="map-box">
+    <iframe src="https://maps.google.com/maps?q=12.3683088,99.9995109&hl=th&z=17&output=embed" loading="lazy"></iframe>
+  </div>
+    
+      <div class="shop-block">
+        <h4>2. ร้านโอเอ็กซ์ ซีฟู้ด (OX Seafood)</h4>
+        <img class="food-img" src="images/ร้านโอเอ็กซ์ ซีฟู้ด.jpg" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='images/pic2.png';}" alt="ร้านโอเอ็กซ์ ซีฟู้ด ปราณบุรี">
+        <p>ร้านซีฟู้ดชื่อดังย่านเขากะโหลก เมนูเด็ด ปูม้าผัดผงกะหรี่ กุ้งอบเกลือ ต้มยำทะเล</p>
+<a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B9%82%E0%B8%AD%E0%B9%80%E0%B8%AD%E0%B9%87%E0%B8%81%E0%B8%8B%E0%B9%8C+%E0%B8%8B%E0%B8%B5%E0%B8%9F%E0%B8%B9%E0%B9%89%E0%B8%94+%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%93%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5">เปิดแผนที่ Google Maps</a>
+  <div class="map-box">
+    <iframe src="https://maps.google.com/maps?q=%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B9%82%E0%B8%AD%E0%B9%80%E0%B8%AD%E0%B9%87%E0%B8%81%E0%B8%8B%E0%B9%8C+%E0%B8%8B%E0%B8%B5%E0%B8%9F%E0%B8%B9%E0%B9%89%E0%B8%94+%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%93%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5&hl=th&z=16&output=embed" loading="lazy"></iframe>
+  </div>
+
+      <div class="shop-block">
+        <h4>3. ครัวลุงยอด ปากน้ำปราณ</h4>
+        <img class="food-img" src="images/ครัวลุงยอด ปากน้ำปราณ.jpg" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='images/market1.png';}" alt="ร้านจิ๋วซีฟู้ด ปากน้ำปราณ">
+        <p>ร้านอาหารทะเลพื้นบ้านรสมือจัดจ้าน เมนูเด็ด แกงส้มปลากะพงยอดมะพร้าว หอยแครงลวก</p>
+<a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7%E0%B8%A5%E0%B8%B8%E0%B8%87%E0%B8%A2%E0%B8%AD%E0%B8%94+%E0%B8%9B%E0%B8%B2%E0%B8%81%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%93">เปิดแผนที่ Google Maps</a>
+  <div class="map-box">
+    <iframe src="https://maps.google.com/maps?q=%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7%E0%B8%A5%E0%B8%B8%E0%B8%87%E0%B8%A2%E0%B8%AD%E0%B8%94+%E0%B8%9B%E0%B8%B2%E0%B8%81%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%93&hl=th&z=16&output=embed" loading="lazy"></iframe>
+  </div>
+    </section>
+
+    <!-- 3. อำเภอสามร้อยยอด -->
+    <section class="card district-item">
+      <span class="badge">📍 อำเภอสามร้อยยอด</span>
+      <h3>3 ร้านอาหารแนะนำ อำเภอสามร้อยยอด</h3>
+
+      <div class="shop-block">
+        <h4>1. ร้านยกซด ซีฟู้ด</h4>
+        <img class="food-img" src="images/ร้านยกซด ซีฟู้ด.jpg" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='images/pic1.png';}" alt="ร้านยกซด ซีฟู้ด สามร้อยยอด">
+        <p>ร้านดังใกล้เขาสามร้อยยอดและทุ่งสามร้อยยอด เมนูเด็ด กุ้งแชบ๊วยอบเกลือ ปลาหมึกผัดกะปิ</p>
+<a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%A2%E0%B8%81%E0%B8%8B%E0%B8%94+%E0%B8%8B%E0%B8%B5%E0%B8%9F%E0%B8%B9%E0%B9%89%E0%B8%94+%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%A2%E0%B8%AD%E0%B8%94">เปิดแผนที่ Google Maps</a>
+  <div class="map-box">
+    <iframe src="https://maps.google.com/maps?q=%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%A2%E0%B8%81%E0%B8%8B%E0%B8%94+%E0%B8%8B%E0%B8%B5%E0%B8%9F%E0%B8%B9%E0%B9%89%E0%B8%94+%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%A2%E0%B8%AD%E0%B8%94&hl=th&z=16&output=embed" loading="lazy"></iframe>
+  </div>
+
+      <div class="shop-block">
+        <h4>2. ร้านครัวคุณต๋อย หาดสามร้อยยอด</h4>
+        <img class="food-img" src="images/ร้านครัวคุณต๋อย หาดสามร้อยยอด.jpg" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='images/pic2.png';}" alt="ร้านครัวคุณต๋อย หาดสามร้อยยอด">
+        <p>ร้านอาหารทะเลบรรยากาศสบายๆ ริมชายหาด เมนูเด็ด ปลากะพงนึ่งมะนาว ยำรวมมิตรทะเล</p>
+<a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7%E0%B8%84%E0%B8%B8%E0%B8%93%E0%B8%95%E0%B9%8B%E0%B8%AD%E0%B8%A2+%E0%B8%AB%E0%B8%B2%E0%B8%94%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%A2%E0%B8%AD%E0%B8%94">เปิดแผนที่ Google Maps</a>
+  <div class="map-box">
+    <iframe src="https://maps.google.com/maps?q=%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7%E0%B8%84%E0%B8%B8%E0%B8%93%E0%B8%95%E0%B9%8B%E0%B8%AD%E0%B8%A2+%E0%B8%AB%E0%B8%B2%E0%B8%94%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%A2%E0%B8%AD%E0%B8%94&hl=th&z=16&output=embed" loading="lazy"></iframe>
+  </div>
+
+      <div class="shop-block">
+        <h4>3. ร้านป้าเอื้อง อาหารป่าและพื้นบ้าน</h4>
+        <img class="food-img" src="images/ร้านป้าเอื้อง อาหารป่าและพื้นบ้าน.jpg" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='images/market1.png';}" alt="ร้านป้าเอื้อง สามร้อยยอด">
+        <p>ร้านอาหารท้องถิ่นรสมือเข้มข้น เมนูเด็ด แกงป่าปลาเห็ดโคน ผัดเผ็ดหมูป่า</p>
+<a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJR-X0FLe1_TARokrTVZhpsuk">เปิดแผนที่ Google Maps</a>
+  <div class="map-box">
+    <iframe src="https://maps.google.com/maps?q=172+%E0%B8%95%E0%B8%B3%E0%B8%9A%E0%B8%A5+%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%A2%E0%B8%AD%E0%B8%94+%E0%B8%AD%E0%B8%B3%E0%B9%80%E0%B8%A0%E0%B8%AD%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%A2%E0%B8%AD%E0%B8%94+%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B8%A7%E0%B8%9A%E0%B8%84%E0%B8%B5%E0%B8%A3%E0%B8%B5%E0%B8%82%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B9%8C+77120&hl=th&z=16&output=embed" loading="lazy"></iframe>
+  </div>
+    </section>
+
+    <!-- 4. อำเภอกุยบุรี -->
+    <section class="card district-item">
+      <span class="badge">📍 อำเภอกุยบุรี</span>
+      <h3>3 ร้านอาหารแนะนำ อำเภอกุยบุรี</h3>
+
+      <div class="shop-block">
+        <h4>1. ร้านครัวชมวาฬ หาดบ่อนอก</h4>
+        <img class="food-img" src="images/ร้านครัวชมวาฬ หาดบ่อนอก.jpg" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='images/pic1.png';}" alt="ร้านครัวชมวาฬ หาดบ่อนอก กุยบุรี">
+        <p>ร้านอาหารริมทะเลเงียบสงบ วัตถุดิบสดจากเรือประมงพื้นบ้าน เมนูเด็ด ยำชะครามกุ้งสด</p>
+<a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJZ1uBj5Ms_DARzJ9aBTh4OzA">เปิดแผนที่ Google Maps</a>
+  <div class="map-box">
+    <iframe src="https://maps.google.com/maps?q=89+%E0%B8%AB%E0%B8%A1%E0%B8%B9%E0%B9%88+6+%E0%B8%96%E0%B8%99%E0%B8%99%E0%B8%8A%E0%B8%B2%E0%B8%A2%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5+%E0%B8%95%E0%B8%B3%E0%B8%9A%E0%B8%A5%E0%B8%9A%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%AD%E0%B8%81+%E0%B8%AD%E0%B8%B3%E0%B9%80%E0%B8%A0%E0%B8%AD%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B8%A7%E0%B8%9A%E0%B8%84%E0%B8%B5%E0%B8%A3%E0%B8%B5%E0%B8%82%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B9%8C+77210&hl=th&z=16&output=embed" loading="lazy"></iframe>
+  </div>
+
+      <div class="shop-block">
+        <h4>2. ร้านอาหารอ่าวไทยซีฟู้ด กุยบุรี</h4>
+        <img class="food-img" src="images/ร้านอาหารอ่าวไทยซีฟู้ด กุยบุรี.jpg" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='images/pic2.png';}" alt="ร้านอาหารป้าติ๋ม กุยบุรี">
+        <p>ร้านอาหารพื้นบ้านรสชาติต้นตำรับ เมนูเด็ด แกงคั่วหอยขม ทอดมันปลาอินทรี</p>
+<a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%B2%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%AD%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%8B%E0%B8%B5%E0%B8%9F%E0%B8%B9%E0%B9%89%E0%B8%94+%E0%B8%81%E0%B8%B8%E0%B8%A2%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5">เปิดแผนที่ Google Maps</a>
+  <div class="map-box">
+    <iframe src="https://maps.google.com/maps?q=%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%B2%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%AD%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%8B%E0%B8%B5%E0%B8%9F%E0%B8%B9%E0%B9%89%E0%B8%94+%E0%B8%81%E0%B8%B8%E0%B8%A2%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5&hl=th&z=16&output=embed" loading="lazy"></iframe>
+  </div>
+
+      <div class="shop-block">
+        <h4>3. เตี๋ยวเรือยุดยา สาขา136 กุยบุรี</h4>
+        <img class="food-img" src="images/ร้านก๋วยเตี๋ยวเรือและอาหารตามสั่งตลาดกุยบุรี.jpg" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='images/market1.png';}" alt="ตลาดกุยบุรี">
+        <p>จุดแวะพักทานมื้อกลางวันยอดนิยมของนักเดินทาง</p>
+<div class="map-box">
+    <iframe src="https://maps.google.com/maps?q=12.1016762,99.8532954&hl=th&z=16&output=embed" loading="lazy"></iframe>
+  </div>
+    </section>
+
+    <!-- 5. อำเภอเมืองประจวบคีรีขันธ์ -->
+    <section class="card district-item">
+      <span class="badge">📍 อำเภอเมืองประจวบคีรีขันธ์</span>
+      <h3>3 ร้านอาหารแนะนำ อำเภอเมืองประจวบคีรีขันธ์</h3>
+
+      <div class="shop-block">
+        <h4>1. ร้านรับลม ชมวิว อ่าวมะนาว</h4>
+        <img class="food-img" src="images/ร้านรับลม ชมวิว อ่าวมะนาว.jpg" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='images/pic1.png';}" alt="ร้านรับลม ชมวิว อ่าวมะนาว">
+        <p>ร้านอาหารทะเลใกล้ชายหาดอ่าวมะนาวและเขาล้อมหมวก เมนูเด็ด กุ้งซอสมะขาม แกงส้มพริกนก</p>
+<a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ8UdVXRuQ_jAR3h73xmjJip0">เปิดแผนที่ Google Maps</a>
+  <div class="map-box">
+    <iframe src="https://maps.google.com/maps?q=11.8212389,99.8003093&hl=th&z=16&output=embed" loading="lazy"></iframe>
+  </div>
+
+      <div class="shop-block">
+        <h4>2. ร้านเพลินสมุทร</h4>
+        <img class="food-img" src="images/ร้านเพลินสมุทร.jpg" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='images/pic2.png';}" alt="ร้านเพลินสมุทร เมืองประจวบฯ">
+        <p>ร้านอาหารเก่าแก่ริมอ่าวประจวบฯ บรรยากาศดี เมนูเด็ด ปลาสำลีแดดเดียว หอยนางรมทรงเครื่อง</p>
+<a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJFXwF1AiE_jARiT1gVvAg4fQ">เปิดแผนที่ Google Maps</a>
+  <div class="map-box">
+    <iframe src="https://maps.google.com/maps?q=44+%E0%B8%96.%E0%B8%8A%E0%B8%B2%E0%B8%A2%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5+%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87+%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B8%A7%E0%B8%9A%E0%B8%84%E0%B8%B5%E0%B8%A3%E0%B8%B5%E0%B8%82%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B9%8C+77000&hl=th&z=16&output=embed" loading="lazy"></iframe>
+  </div>
+
+      <div class="shop-block">
+        <h4>3. ร้านแพทหัวกุญแจซีฟู้ด (ศุกร์-เสาร์)</h4>
+        <img class="food-img" src="images/ร้านแพทหัวกุญแจซีฟู้ด.jpg" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='images/market1.png';}" alt="ถนนคนเดินสะพานสราญวิถี">
+        <p>แหล่งรวมอาหารพื้นถิ่น ขนมโบราณ และซีฟู้ดปิ้งย่างริมทะเล</p>
+<a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%9E%E0%B8%97%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B8%81%E0%B8%B8%E0%B8%8D%E0%B9%81%E0%B8%88%E0%B8%8B%E0%B8%B5%E0%B8%9F%E0%B8%B9%E0%B9%89%E0%B8%94">เปิดแผนที่ Google Maps</a>
+  <div class="map-box">
+    <iframe src="https://maps.google.com/maps?q=%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%9E%E0%B8%97%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B8%81%E0%B8%B8%E0%B8%8D%E0%B9%81%E0%B8%88%E0%B8%8B%E0%B8%B5%E0%B8%9F%E0%B8%B9%E0%B9%89%E0%B8%94&hl=th&z=16&output=embed" loading="lazy"></iframe>
+  </div>
+    </section>
+
+    <!-- 6. อำเภอทับสะแก -->
+    <section class="card district-item">
+      <span class="badge">📍 อำเภอทับสะแก</span>
+      <h3>3 ร้านอาหารแนะนำ อำเภอทับสะแก</h3>
+
+      <div class="shop-block">
+        <h4>1. ร้านครัวริมเล หาดวนกร</h4>
+        <img class="food-img" src="images/ร้านครัวริมเล หาดวนกร.jpg" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='images/pic1.png';}" alt="ร้านครัวริมเล หาดวนกร ทับสะแก">
+        <p>ร้านอาหารท้องถิ่นรสมือจัดจ้านใกล้อุทยานแห่งชาติหาดวนกร เมนูเด็ด ปลาอินทรีทอดน้ำปลา</p>
+<a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=10.8583478,99.4353027">เปิดแผนที่ Google Maps</a>
+  <div class="map-box">
+    <iframe src="https://maps.google.com/maps?q=10.8583478,99.4353027&hl=th&z=16&output=embed" loading="lazy"></iframe>
+  </div>
+
+      <div class="shop-block">
+        <h4>2. ร้านอาหารกบซีฟู๊ด ห้วยยาง</h4>
+        <img class="food-img" src="images/ร้านอาหารกบซีฟู๊ด ห้วยยาง.jpg" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='images/pic2.png';}" alt="ร้านอาหารทะเลหาดทับสะแก">
+        <p>ร้านบรรยากาศเป็นกันเองริมชายหาด เมนูเด็ด หมึกไข่ต้มหวาน กุ้งอบวุ้นเส้น</p>
+<a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%B2%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%81%E0%B8%9A%E0%B8%8B%E0%B8%B5%E0%B8%9F%E0%B8%B9%E0%B9%89%E0%B8%94+%E0%B8%AB%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%A2%E0%B8%B2%E0%B8%87">เปิดแผนที่ Google Maps</a>
+  <div class="map-box">
+    <iframe src="https://maps.google.com/maps?q=%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%B2%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%81%E0%B8%9A%E0%B8%8B%E0%B8%B5%E0%B8%9F%E0%B8%B9%E0%B9%89%E0%B8%94+%E0%B8%AB%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%A2%E0%B8%B2%E0%B8%87&hl=th&z=16&output=embed" loading="lazy"></iframe>
+  </div>
+
+      <div class="shop-block">
+        <h4>3. ร้านขนมจีนทุ่งประดู่</h4>
+        <img class="food-img" src="images/ร้านขนมจีนทุ่งประดู่.jpg" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='images/market1.png';}" alt="ตลาดทับสะแก">
+        <p>เมนูมื้อเช้าขึ้นชื่อ น้ำยาเข้มข้นเสิร์ฟพร้อมผักพื้นบ้าน</p>
+<a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%82%E0%B8%99%E0%B8%A1%E0%B8%88%E0%B8%B5%E0%B8%99%E0%B8%97%E0%B8%B8%E0%B9%88%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B9%E0%B9%88">เปิดแผนที่ Google Maps</a>
+  <div class="map-box">
+    <iframe src="https://maps.google.com/maps?q=%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%82%E0%B8%99%E0%B8%A1%E0%B8%88%E0%B8%B5%E0%B8%99%E0%B8%97%E0%B8%B8%E0%B9%88%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B9%E0%B9%88&hl=th&z=16&output=embed" loading="lazy"></iframe>
+  </div>
+    </section>
+
+    <!-- 7. อำเภอบางสะพาน -->
+    <section class="card district-item">
+      <span class="badge">📍 อำเภอบางสะพาน</span>
+      <h3>3 ร้านอาหารแนะนำ อำเภอบางสะพาน</h3>
+
+      <div class="shop-block">
+        <h4>1.ครัวการัณย์สุข</h4>
+        <img class="food-img" src="images/ครัวการัณย์สุข1.jpg" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='images/pic1.png';}" alt="ร้านครัวชาวเล หาดบ้านกรูด">
+        <p>ร้านอาหารพื้นถิ่นติดริมชายหาดบ้านกรูด ใกล้ถ้ำมาร้อน เมนูเด็ด แกงส้มหน่อไม้ดองปลาเก๋า</p>
+<a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=11.3540257,99.568868">เปิดแผนที่ Google Maps</a>
+  <div class="map-box">
+    <iframe src="https://maps.google.com/maps?q=11.3540257,99.568868&hl=th&z=16&output=embed" loading="lazy"></iframe>
+  </div>
+
+      <div class="shop-block">
+        <h4>2. ร้านหนูโภชนา บ้านกรูด</h4>
+        <img class="food-img" src="images/ร้านหนูโภชนา บ้านกรูด.jpg" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='images/pic2.png';}" alt="ร้านหนูโภชนา บ้านกรูด">
+        <p>ร้านซีฟู้ดเจ้าดังประจำหาดบ้านกรูด เมนูเด็ด หมึกผัดน้ำดำ ปูม้านึ่งสด</p>
+<a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AB%E0%B8%99%E0%B8%B9%E0%B9%82%E0%B8%A0%E0%B8%8A%E0%B8%99%E0%B8%B2+%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%A3%E0%B8%B9%E0%B8%94">เปิดแผนที่ Google Maps</a>
+  <div class="map-box">
+    <iframe src="https://maps.google.com/maps?q=%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AB%E0%B8%99%E0%B8%B9%E0%B9%82%E0%B8%A0%E0%B8%8A%E0%B8%99%E0%B8%B2+%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%A3%E0%B8%B9%E0%B8%94&hl=th&z=16&output=embed" loading="lazy"></iframe>
+  </div>
+
+      <div class="shop-block">
+        <h4>3. ร้านปลาทูซีฟู้ด บ้านกรูด</h4>
+        <img class="food-img" src="images/ร้านปลาทูซีฟู้ด บ้านกรูด.jpg" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='images/market1.png';}" alt="ตลาดสดเทศบาลกำเนิดนพคุณ">
+        <p>ร้านซีฟู๊ดเจ้าดังริมทะเล เมนูเด็ด สดใหม่ ส้มตำรสแซ่บ</p>
+<a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%9B%E0%B8%A5%E0%B8%B2%E0%B8%97%E0%B8%B9%E0%B8%8B%E0%B8%B5%E0%B8%9F%E0%B8%B9%E0%B9%89%E0%B8%94+%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%A3%E0%B8%B9%E0%B8%94">เปิดแผนที่ Google Maps</a>
+  <div class="map-box">
+    <iframe src="https://maps.google.com/maps?q=%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%9B%E0%B8%A5%E0%B8%B2%E0%B8%97%E0%B8%B9%E0%B8%8B%E0%B8%B5%E0%B8%9F%E0%B8%B9%E0%B9%89%E0%B8%94+%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%A3%E0%B8%B9%E0%B8%94&hl=th&z=16&output=embed" loading="lazy"></iframe>
+  </div>
+    </section>
+
+    <!-- 8. อำเภอบางสะพานน้อย -->
+    <section class="card district-item">
+      <span class="badge">📍 อำเภอบางสะพานน้อย</span>
+      <h3>3 ร้านอาหารแนะนำ อำเภอบางสะพานน้อย</h3>
+
+      <div class="shop-block">
+        <h4>1. ร้านริมเลซีฟู้ด อ่าวบ่อทองหลาง</h4>
+        <img class="food-img" src="images/ร้านริมเลซีฟู้ด อ่าวบ่อทองหลาง.jpg" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='images/pic1.png';}" alt="ร้านริมเลซีฟู้ด อ่าวบ่อทองหลาง">
+        <p>ร้านบรรยากาศสบายๆ ใกล้จุดชมวิวอ่าวบ่อทองหลาง เมนูเด็ด ปลาเก๋าราดพริก</p>
+<a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%A3%E0%B8%B4%E0%B8%A1%E0%B9%80%E0%B8%A5%E0%B8%8B%E0%B8%B5%E0%B8%9F%E0%B8%B9%E0%B9%89%E0%B8%94+%E0%B8%AD%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%9A%E0%B9%88%E0%B8%AD%E0%B8%97%E0%B8%AD%E0%B8%87%E0%B8%AB%E0%B8%A5%E0%B8%B2%E0%B8%87">เปิดแผนที่ Google Maps</a>
+  <div class="map-box">
+    <iframe src="https://maps.google.com/maps?q=%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%A3%E0%B8%B4%E0%B8%A1%E0%B9%80%E0%B8%A5%E0%B8%8B%E0%B8%B5%E0%B8%9F%E0%B8%B9%E0%B9%89%E0%B8%94+%E0%B8%AD%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%9A%E0%B9%88%E0%B8%AD%E0%B8%97%E0%B8%AD%E0%B8%87%E0%B8%AB%E0%B8%A5%E0%B8%B2%E0%B8%87&hl=th&z=16&output=embed" loading="lazy"></iframe>
+  </div>
+
+      <div class="shop-block">
+        <h4>2. ครัวจี๊ดจ๊าด (ฝั่งท่าเรือบางสะพานน้อย)</h4>
+        <img class="food-img" src="images/ครัวจี๊ดจ๊าด.jpg" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='images/pic2.png';}" alt="ร้านครัวเกาะทะลุ บางสะพานน้อย">
+        <p>ร้านอาหารทะเลสดใหม่สำหรับนักท่องเที่ยวก่อนข้ามไปดำน้ำเกาะทะลุ</p>
+<a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7%E0%B8%88%E0%B8%B5%E0%B9%8A%E0%B8%94%E0%B8%88%E0%B9%8A%E0%B8%B2%E0%B8%94">เปิดแผนที่ Google Maps</a>
+  <div class="map-box">
+    <iframe src="https://maps.google.com/maps?q=%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7%E0%B8%88%E0%B8%B5%E0%B9%8A%E0%B8%94%E0%B8%88%E0%B9%8A%E0%B8%B2%E0%B8%94&hl=th&z=16&output=embed" loading="lazy"></iframe>
+  </div>
+
+      <div class="shop-block">
+        <h4>3. ล้านทะเลซีฟู๊ด</h4>
+        <img class="food-img" src="images/ล้านทะเลซีฟู๊ด1.jpg" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='images/market1.png';}" alt="ร้านอาหารพื้นบ้านบางสะพานน้อย">
+        <p>เมนูเด็ด ยำไข่แมงดาทะเล ต้มส้มปลากระบอก</p>
+<a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5%E0%B8%8B%E0%B8%B5%E0%B8%9F%E0%B8%B9%E0%B9%8A%E0%B8%94+%E0%B8%A1%E0%B9%88%E0%B8%B2%E0%B8%A3%E0%B8%B3%E0%B8%9E%E0%B8%B6%E0%B8%87+%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%AA%E0%B8%B0%E0%B8%9E%E0%B8%B2%E0%B8%99">เปิดแผนที่ Google Maps</a>
+  <div class="map-box">
+    <iframe src="https://maps.google.com/maps?q=11.2056,99.4859&hl=th&z=16&output=embed" loading="lazy"></iframe>
+  </div>
+    </section>
+
+    <a class="button" href="plan.html">ไปหน้าวางแผนเที่ยว</a>
+  </main>
+
+  <footer>
+    <p>นางสาวชุติกาญจน์ หวังเจริญ 044 | เที่ยวบ้านเรา · ใบงานฝึกปฏิบัติวิชาการสร้างเว็บไซต์ทางธุรกิจ</p>
+  </footer>
+
+  <script>
+    function searchDistrict() {
+      let input = document.getElementById('searchInput').value.toLowerCase();
+      let cards = document.getElementsByClassName('district-item');
+      let foundCount = 0;
+
+      for (let i = 0; i < cards.length; i++) {
+        let textContent = cards[i].innerText.toLowerCase();
+        if (textContent.includes(input)) {
+          cards[i].style.display = "";
+          foundCount++;
+        } else {
+          cards[i].style.display = "none";
+        }
+      }
+
+      let noResultMsg = document.getElementById('noResult');
+      if (foundCount === 0) {
+        noResultMsg.style.display = "block";
+      } else {
+        noResultMsg.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>
